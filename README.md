@@ -13,6 +13,7 @@ Awesome OpenAPI is a curated list of public OpenAPI endpoints.
 - [Strava](https://developers.strava.com/swagger/swagger.json)
 - [Unolia](https://app.unolia.com/docs/openapi.yaml)
 - [Val Town](https://api.val.town/openapi.json)
+- [Vehicle Imagery](https://api.vehicleimagery.com/api/openapi.json)
 - [Vercel](https://openapi.vercel.sh/)
 - [Xquik](https://xquik.com/openapi.json)
 - [Zoom](https://developers.zoom.us/api-specs/zoom-api/methods/ZoomMeetingAPI-spec.json)
